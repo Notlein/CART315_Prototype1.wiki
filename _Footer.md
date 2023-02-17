@@ -26,7 +26,7 @@ However, once I got the thing working by deleting and recloning the repository, 
 
 1. Always prepare 15 minutes in advance. Things can get quirky quickly.
 
-2. It seems that since I didn't explain the purpose of the game (on purpose) and only gave instructions for playing - click to pop balloons, WASD to move, space to jump - the testers drew their own conclusions about the game mechanics. Here are some funny examples: - "Does shooting balloons make you jump higher? The more I pop them, the higher I jump?" - "Oh, it must be 30 seconds on the platform" - "I think the disappearing platform is a glitch" - "Oh, I think the balloons regenerate", - "That random ball of light definitely does something!".
+2. It seems that since I didn't explain the purpose of the game (on purpose) and only gave instructions for playing - click to pop balloons, WASD to move, space to jump - the testers drew their own conclusions about the game mechanics. Here are some examples: - "Does shooting balloons make you jump higher? The more I pop them, the higher I jump?" - "Oh, it must be 30 seconds on the platform" - "I think the disappearing platform is a glitch" - "Oh, I think the balloons regenerate", - "That random ball of light definitely does something!".
 Of course, these are all completely false assumptions :)
 
 3. The music was always a positive element and probably "saved" the game from a gameplay perspective. I died a little inside every time, even though that was kind of the point, wasn't it?
