@@ -41,7 +41,7 @@ Of course, these are all completely false assumptions :)
 
 8. The jump was high enough to reach the balloons, which someone liked and kept doing.
 
-9. Most said it looked like Fall Guys. I may have to look into this game more.
+9. Some said it reminded them of _Fall Guys_. I may have to look into this game more.
 
 10. The popping casts without visual effects were unappealing and not a good strategy to entice the behaviour.
 
